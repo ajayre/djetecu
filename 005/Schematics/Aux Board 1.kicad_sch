@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "Bosch D-Jetronic ECU 0 280 002 005")
-		(date "2022-03-13")
-		(rev "1.09")
+		(date "2026-12-26")
+		(rev "1.10")
 		(company "Mercedes-Benz")
 		(comment 1 "M117.982 Engine")
 		(comment 2 "Bosch Order # 0 280 002 005")
@@ -5304,6 +5304,17 @@
 		)
 		(property "Notes" "1N904 30V, 10mA, .6V drop"
 			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "2=1 1=2"
+			(at 101.6 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
